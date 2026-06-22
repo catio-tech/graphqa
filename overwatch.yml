@@ -6,7 +6,7 @@ owner: "@catio-tech/engineering"
 
 classification:
   tier: 4
-  lifecycle: active
+  lifecycle: experimental
 
 deploy:
   strategy: trunk
