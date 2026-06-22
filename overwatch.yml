@@ -1,0 +1,12 @@
+# Overwatch manifest — see /docs for the schema.
+---
+apiVersion: overwatch/v1
+kind: library
+owner: "@catio-tech/engineering"
+
+classification:
+  tier: 4
+  lifecycle: experimental
+
+deploy:
+  strategy: trunk
